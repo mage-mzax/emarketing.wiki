@@ -29,11 +29,9 @@ So lets choose "Email" as medium and give your campaign a name, e.g. "My First T
 For the next step you have to define the campaign recipients. Now this is important to understand, you have to tell your campaign where to look for recipients. 
 At the moment you have three options available:
 
-*Magento Customers* - If you want to send a campaign to your customers based on your customers attributes or behaviour, then this is what you want to choose. Common examples are *"Welcome Email"*, *"Happy Birthday Email"*, *"Long time no buy"* or some one-off newsletter to a certain segment of customers. It will basically use your customer table.
-
-*Magento Orders* - Sometimes you want to send an email to your customers that have just placed an orders — or even guest checkout orders that don’t have any customer defined. For instance — *order follow up*, *give us a review*, *up sale - bought X but not Y*. Basically, when you want to send out an email to your customers only once, no matter how often they buy then you would use *“Magento Customer”* as email provider, if however you want to send out an email to when ever a customer buys something, you would go for the “Magento Order” option.
-
-*Magento Shopping Carts* - The best example would be your *Abandon Shopping Cart* email. You can send out an email to any active cart that has at least one item in it.
++ **Magento Customers** - If you want to send a campaign to your customers based on your customers attributes or behaviour, then this is what you want to choose. Common examples are *"Welcome Email"*, *"Happy Birthday Email"*, *"Long time no buy"* or some one-off newsletter to a certain segment of customers. It will basically use your customer table.
++ **Magento Orders** - Sometimes you want to send an email to your customers that have just placed an orders — or even guest checkout orders that don’t have any customer defined. For instance — *order follow up*, *give us a review*, *up sale - bought X but not Y*. Basically, when you want to send out an email to your customers only once, no matter how often they buy then you would use *“Magento Customer”* as email provider, if however you want to send out an email to when ever a customer buys something, you would go for the “Magento Order” option.
++ **Magento Shopping Carts** - The best example would be your *Abandon Shopping Cart* email. You can send out an email to any active cart that has at least one item in it.
 
 ----
 
