@@ -99,6 +99,6 @@ Once you are done with your emails click **"Start"** to run your campaign.
 
 
 ## Further reading:
-* Using the email editor
+* [[Using the email editor|Using-the-email-editor]]
 * Available campaign settings
 * Creating an email template
