@@ -1,0 +1,1 @@
+Install extension via [Magento Connect](http://www.magentocommerce.com/magento-connect/mzax-emarketing.html) or find out more at <http://www.mzax.de>
