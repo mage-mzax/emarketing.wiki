@@ -22,7 +22,7 @@ If disabled, you will get a code editor for section in your email that you want 
 
 ## Google Analytics
 
-If enabled, the extension will automatically add the utm parameters to your links. *Source* and *Medium* can be configured here. *Campaign*, *Content* and *Term* are generated from the link and campaign name. The guys from [curtain.com|http://cutroni.com/blog/2008/11/04/email-tracking-with-google-analytics/] have written a nice blog post about this.
+If enabled, the extension will automatically add the utm parameters to your links. *Source* and *Medium* can be configured here. *Campaign*, *Content* and *Term* are generated from the link and campaign name. The guys from [curtain.com](http://cutroni.com/blog/2008/11/04/email-tracking-with-google-analytics/) have a nice blog post about this.
 
 **Enable UTM Parameters** - Enable/Disable the UTM parameters.
 
@@ -93,7 +93,7 @@ emails later correctly on devices only supporting Inline-CSS.
 
 **Email Transporter** - You can define a transporter for your emails. 
 * **Sendmail** is the default php internal transporter.
-* **SMTP** lets you choose any smtp server to send out your emails. This works great for email providers like SendGrid or Mandrill as well as email testing environments like mailtrap.
+* **SMTP** lets you choose any smtp server to send out your emails. This works great for email providers like [SendGrid](https://sendgrid.com/) or [Mandrill](http://mandrill.com/) as well as email testing environments like [mailtrap](https://mailtrap.io/).
 * **File System** is only used for testing and debugging locally. All emails are saved locally in `/var/mzax`.
 
 Of cause you can also create your own email transporters.
