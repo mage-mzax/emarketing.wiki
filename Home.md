@@ -6,5 +6,5 @@ As this extension grows I will try to keep up with some helpful wiki pages. If y
 Check out [[this page on how to create a new email marketing campaign|How-to-create-a-campaign]] or check out [[how to use the email editor|Using-the-email-editor]].
 
 ## Configurations
-[[Configuration|Magento-Emarketing-Configuration]]
-[[Handling email bounces & replies|Handling-bounces,-auto-responses-and-replies]]
+* [[Configuration|Magento-Emarketing-Configuration]]
+* [[Handling email bounces & replies|Handling-bounces,-auto-responses-and-replies]]
