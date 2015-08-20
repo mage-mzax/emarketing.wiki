@@ -1,5 +1,7 @@
 # Send out with SendGrid (v0.3.1)
 
+You need an [SendGrid](https://sendgrid.com/) account first.
+
 In your configuration *(Magento Admin Panel -> System -> Configuration | eMarketing)* under the section *Email* you can choose SendGrid as a transporter. You will be asked for your username and password. The extension will try to connect to your system via SMTP.
 
 You can also define [Categories](https://sendgrid.com/docs/User_Guide/Statistics/categories.html) for your setup and/or add your campaign tags as categories.
