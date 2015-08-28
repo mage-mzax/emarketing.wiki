@@ -5,7 +5,7 @@ As this extension grows I will try to keep up with some helpful wiki pages. If y
 ## How to get started
 Check out [[this page on how to create a new email marketing campaign|How-to-create-a-campaign]] or check out [[how to use the email editor|Using-the-email-editor]].
 
-Get more advanced and find out [how you can insert coupon codes|Add-Coupon-Codes-to-Email] to your emails.
+Get more advanced and find out [[how you can insert coupon codes|Add-Coupon-Codes-to-Email]] to your emails.
 
 ## Configurations
 * [[Configuration|Magento-Emarketing-Configuration]]
