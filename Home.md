@@ -16,3 +16,6 @@ Get more advanced and find out [[how you can insert coupon codes|Add-Coupon-Code
 Every Magento installation has its own module and sometimes you need want them to integrate in your campaigns. The topics listed here will give you a starting point for your dev-team.
 
 * [[Creating custom filters|Creating-your-own-filters]]
+* [[Advanced email content|Advanced-email-content]]
+
+
